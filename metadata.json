@@ -1,0 +1,5 @@
+{
+  "name": "GML Code Compiler",
+  "description": "A tool to compile multiple GameMaker Language (.gml) files into a single text block. Add object names and events to create a complete context for AI prompts.",
+  "requestFramePermissions": []
+}
